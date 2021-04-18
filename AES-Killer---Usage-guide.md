@@ -47,14 +47,6 @@ I'll be using the following code snippet for the encryption and decryption in th
 <img src="https://i.imgur.com/7gvIxLK.png">
 
 
-
-### What AES Killer does
-
-- The IProxyListener decrypt requests and encrypt responses, and an IHttpListener than encrypt requests and decrypt responses.
-- Burp sees the decrypted traffic, including Proxy, Repeater, Intruder and Scanner, but the client/mobile app and server receive the encrypted version.
-
-
-
 ### AES Killer setup
 
 Download the latest jar file from <a href="https://github.com/Ebryx/AES-Killer/releases" target=_blank>GitHub Release</a> and add it to Burp Extender.
