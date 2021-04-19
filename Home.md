@@ -4,7 +4,7 @@
 
 For this usage guide, I'll be using the <a href="https://github.com/d3vilbug/demo-example-code-snippets/tree/master/AES_Killer-NodeJS-DemoApp" target=_blank>AES Killer - Demo App</a> where I have simulated all possible scenarios with different variation in request and response to cover maximum possible combination which could occur. I have simulated the below mention test cases
 
-- Complete Request & Reponse request
+- Complete Request & Response request
 - Specific Request Parameters and complete response
 - Specific JSON Request parameters & complete response
 - Specific Request and Response Parameters
@@ -13,7 +13,7 @@ For this usage guide, I'll be using the <a href="https://github.com/d3vilbug/dem
 
 The application is sending back post data in response
 
-#### Demp App Setup
+#### Demo App Setup
 
 Download the <a href="https://github.com/d3vilbug/demo-example-code-snippets/tree/master/AES_Killer-NodeJS-DemoApp" target=_blank>AES Killer - Demo App</a> and do the following
 
