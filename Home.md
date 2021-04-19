@@ -8,8 +8,7 @@ For this usage guide, I'll be using the <a href="https://github.com/d3vilbug/dem
 - Specific Request Parameters and complete response
 - Specific JSON Request parameters & complete response
 - Specific Request and Response Parameters
-- Override Request & Response - Form
-- Override Request & Response - JSON
+- Override Request & Response
 
 The application is sending back post data in response
 
@@ -55,7 +54,7 @@ Download the latest jar file from <a href="https://github.com/Ebryx/AES-Killer/r
 
 
 
-Now lets move towards the demo.
+Now, let's move towards the demo.
 
 
 
